@@ -385,5 +385,5 @@ Open, for Rafay:
 - Applied with Rafay's yes after a dry run in an undone transaction; version recorded. Must be live before CONNECTORS=on (GET /api/connectors reads the column).
 - Rollback: `supabase/rollback/20261127_learn_how_i_work_rollback.sql`.
 
-## Lock screen default (Nov 28 2026): DRAFT in supabase/pending/, NOT APPLIED (needs Rafay's yes)
+## Lock screen default (Nov 28 2026): APPLIED to live main Nov 28 2026
 - `20261128000001_lock_screen_default_full.sql`: `user_settings.lock_screen` default 'short' -> 'full' (Rafay). Only the default; the 7 existing rows keep 'short'. Rollback in the file header.
