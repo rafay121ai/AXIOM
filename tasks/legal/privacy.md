@@ -1,6 +1,6 @@
 # Axiom Privacy Policy
 
-DRAFT. Not in force. Last updated: [DATE].
+Tester version, not yet checked by a lawyer. Last updated: 29 November 2026.
 
 ---
 
@@ -29,8 +29,8 @@ Decisions you must make:
 6. **Retention while the account is open.** Nothing in the code deletes old
    rows on a timer. The draft says "kept until you delete your account". If
    you want limits (for example cost logs after 12 months), they need code.
-7. **Old web app.** If the Vercel web app is still live for anyone, add
-   Vercel as a processor. [CHECK]
+7. **Web app.** The Expo web app is served by Vercel; added as a processor
+   in section 9 (Nov 29 2026).
 8. **Who reviews shared stories.** Drafted as "a person at Axiom" (you, per
    PRODUCT.md). If anyone else ever reviews, name the role.
 
@@ -52,9 +52,8 @@ A lawyer should check:
 
 ## 1. Who we are
 
-Axiom is a free app for founders. It is run by [OPERATOR LEGAL NAME],
-[ADDRESS], [COUNTRY] ("Axiom", "we"). For anything about your data, write to
-[CONTACT EMAIL].
+Axiom is a free app for founders. It is run by Rafay Essani ("Axiom", "we"). For anything about your data, write to
+essanirafay@gmail.com.
 
 ## 2. The short version
 
@@ -135,12 +134,14 @@ Your messages are also checked for signs of distress before anything else
 happens. Most checks run on our server with fixed rules. When the rules are
 unsure, the message is sent to OpenAI for a second opinion.
 
-We do not send OpenAI your email address. [CHECK that no prompt includes the
-email or Google name]
+We do not send OpenAI your email address with your account details. If you
+connect Gmail or Calendar, the text of an email or meeting can still mention it.
+[CHECK done Nov 29 2026: prompts use names, never the founder's own address; email
+bodies are passed as they are.]
 
 How long OpenAI keeps API data, and whether it uses it for training, is set by
-OpenAI's terms for API customers. [CHECK OpenAI API data terms] and state them
-here in one line.
+OpenAI's terms for API customers. [CHECK OpenAI API data terms and state them
+here in one line.]
 
 AI output can be wrong. See the Terms of Use.
 
@@ -229,11 +230,12 @@ We do not sell your data. We share it only with the services that run Axiom:
 | Service | What it does | Where |
 |---|---|---|
 | Supabase | Database and sign-in | Singapore (AWS ap-southeast-1) |
-| Render | Runs our server | Singapore [CHECK in Render dashboard] |
-| Google | Sign-in with Google | [CHECK] |
+| Render | Runs our server | Singapore |
+| Vercel | Serves the web app's pages (it does not receive what you write) | Global network [CHECK] |
+| Google | Sign-in with Google | Google's own network [CHECK] |
 | Composio | Connects Gmail, Calendar and Notion when you choose to (section 8) | United States [CHECK] |
 | OpenAI | Writes Axiom's replies, second check for distress | United States [CHECK OpenAI API data terms] |
-| Expo, Apple (APNs), Google (FCM) | Deliver reminders to your phone | [CHECK] |
+| Expo, Apple (APNs), Google (FCM) | Deliver reminders to your phone | United States and their own networks [CHECK] |
 
 Reminders pass through Expo and Apple or Google. They carry the reminder text,
 which can name your move or situation. In Settings you choose whether the lock
@@ -247,8 +249,8 @@ life. [CHECK with lawyer]
 - Your account data: until you delete your account.
 - After you ask to delete: 7 days, in case you change your mind. Then it is
   deleted (see section 12).
-- Database backups: deleted data can remain in backups for up to [BACKUP
-  DAYS] days, then it is gone. [CHECK Supabase plan backup retention]
+- Database backups: deleted data can remain for a short time in our database
+  provider's own backups, then it is gone. [CHECK Supabase plan backup retention; free plan as of Nov 29 2026]
 - OpenAI: under OpenAI's own retention. [CHECK OpenAI API data terms]
 - Published anonymised stories: see section 7.
 - Anonymous "Learn how I work" patterns: kept after you leave (section 8).
@@ -281,9 +283,9 @@ In the app, at any time:
 - **Correct your sign-up answers** in the app. [CHECK the edit screen ships
   before launch; PRODUCT.md lists it as not yet designed]
 
-You can also write to [CONTACT EMAIL] to ask for access, correction, deletion
+You can also write to essanirafay@gmail.com to ask for access, correction, deletion
 or a copy of your data, to object to how we use it, or to ask us to limit it.
-We answer within [30] days. [CHECK] You can complain to the data protection
+We answer within 30 days. [CHECK] You can complain to the data protection
 authority where you live.
 
 ## 13. Security
@@ -300,9 +302,9 @@ law requires.
 
 ## 14. Children
 
-Axiom is for people aged [18] and over. [DECIDE] We do not knowingly collect
+Axiom is for people aged 18 and over. We do not knowingly collect
 data from anyone younger. If you think a child has an account, write to
-[CONTACT EMAIL] and we will delete it.
+essanirafay@gmail.com and we will delete it.
 
 ## 15. Changes
 
@@ -311,7 +313,7 @@ matters, we will tell you in the app before it takes effect.
 
 ## 16. Contact
 
-[OPERATOR LEGAL NAME], [ADDRESS], [COUNTRY]. [CONTACT EMAIL].
+Rafay Essani. essanirafay@gmail.com.
 
 ---
 
